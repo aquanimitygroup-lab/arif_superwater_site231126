@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Super Water: Everyday hydration, re-engineered | Aquanimity</title>
-<meta name="description" content="Super Water by Aquanimity: everyday hydration, re-engineered. Powered by Theraeon HD, a patented multimineral blend developed with BUET ABRI and studied in a randomised controlled trial at CGHR, Diabetic Association of Bangladesh.">
+<meta name="description" content="Super Water by Aquanimity: everyday hydration, re-engineered. Powered by Theraeon HD, a patented multimineral blend (Patent File No. BD/P/2023/314) developed with BUET ABRI and studied in a randomised controlled trial at CGHR, Diabetic Association of Bangladesh.">
 <meta property="og:title" content="Super Water: Everyday hydration, re-engineered">
 <meta property="og:description" content="Theraeon HD multimineral water by Aquanimity. Zero calories. From Tk 30.">
 <meta property="og:type" content="website">
@@ -265,6 +265,10 @@ a{color:inherit}
 .preclin{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;border:1px solid rgba(255,255,255,.14);border-radius:26px;padding:34px;background:rgba(255,255,255,.04);margin-bottom:20px}
 .preclin h3{font-size:clamp(24px,2.4vw,30px);font-weight:900;line-height:1.1;letter-spacing:-.015em;margin:10px 0 12px}
 .preclin p{color:rgba(255,255,255,.72);font-size:16px;max-width:52ch}
+.preclin-where{margin-top:12px}
+.preclin-logos{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.preclin-logos li{width:76px;height:76px;border-radius:14px;background:#fff;display:grid;place-items:center;padding:8px}
+.preclin-logos img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
 .preclin-stats{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 .preclin-stats li{border-left:2px solid var(--cyan);padding:4px 0 4px 14px}
 .preclin-stats b{display:block;font-size:40px;font-weight:900;letter-spacing:-.03em;line-height:1}
@@ -528,7 +532,7 @@ body.cart-open .drawer{transform:none;visibility:visible}
       <div class="eyebrow rv" data-cms="hero.eyebrow">Enhanced water</div>
       <h1 id="heroTitle" class="rv d1 hero-title"><span class="sw hero-sw"><img src="assets/sw-en-v2.svg" alt="" width="769" height="337"></span><span class="sw hero-sw hero-bn" lang="bn"><img src="assets/sw-bn.png" alt="" width="1004" height="492"></span><span class="sr-only">Super Water · সুপার ওয়াটার</span></h1>
       <p class="tagline rv d1"><span data-cms="hero.tagline1">Everyday hydration,</span> <em data-cms="hero.tagline2">re-engineered.</em></p>
-      <p class="lede rv d2" data-cms="hero.lede">Powered by Theraeon HD, our patented multimineral blend, in water that still tastes like natural mineral water. Zero calories.</p>
+      <p class="lede rv d2" data-cms="hero.lede">Powered by Theraeon HD, our patented multimineral blend (Patent File No. BD/P/2023/314), in water that still tastes like natural mineral water. Zero calories.</p>
       <div class="hero-ctas rv d3">
         <a class="btn btn-primary" href="#shop"><span data-cms="hero.cta_shop">Shop Super Water</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -539,7 +543,7 @@ body.cart-open .drawer{transform:none;visibility:visible}
 
     <div class="hero-bottle">
       <div class="halo"></div>
-      <img id="heroBottle" src="assets/bottle-hero-v1.webp" alt="A 500 mL bottle of Super Water">
+      <img id="heroBottle" src="assets/bottle-hero-v2.webp" alt="A 500 mL bottle of Super Water">
       <div class="shadow"></div>
     </div>
 
@@ -566,14 +570,14 @@ body.cart-open .drawer{transform:none;visibility:visible}
         <div class="eyebrow rv" data-cms="ing.eyebrow">What's inside</div>
         <h2 class="h2 rv d1" id="ingTitle" style="margin-top:14px"><span data-cms="ing.title1">Theraeon HD.</span> <em data-cms="ing.title2">Six minerals, one bottle.</em></h2>
       </div>
-      <p class="lede rv d2" data-cms="ing.lede">At its heart is Theraeon HD—our patented multimineral blend, formulated to support electrolyte balance, immunity, heart &amp; muscle health and balanced blood sugar.</p>
+      <p class="lede rv d2" data-cms="ing.lede">At its heart is Theraeon HD—our patented multimineral blend (Patent File No. BD/P/2023/314), formulated to support electrolyte balance, immunity, heart &amp; muscle health and balanced blood sugar.</p>
     </div>
 
     <div class="ing-grid">
       <div class="ing-stage" aria-hidden="true">
         <div class="ing-ring"></div>
         <div class="ing-symbol"><b id="ingSym">K</b><small id="ingSymLabel">Potassium</small></div>
-        <img id="ingBottle" src="assets/bottle-clear-v2.webp" alt="">
+        <img id="ingBottle" src="assets/bottle-clear-v3.webp" alt="">
         <div class="ing-dots"><i class="on"></i><i></i><i></i><i></i></div>
       </div>
 
@@ -651,6 +655,12 @@ body.cart-open .drawer{transform:none;visibility:visible}
         <div class="eyebrow" data-cms="pre.eyebrow">Preclinical studies</div>
         <h3 data-cms="pre.title">Tested for safety and efficacy before it reached people.</h3>
         <p data-cms="pre.text">In preclinical studies, the diabetic group given Theraeon HD-infused water had lower blood glucose levels than the diabetic group given regular water. Non-diabetic groups stayed in the normal range, even at ten times the human-equivalent dose.</p>
+        <p class="preclin-where" data-cms="pre.where">The preclinical studies were conducted at Bangladesh University in collaboration with BUET ABRI and the National Heart Foundation of Bangladesh.</p>
+        <ul class="preclin-logos" aria-label="Preclinical study partners">
+          <li><img src="assets/logo-bu.png" alt="Bangladesh University" width="260" height="236"></li>
+          <li><img src="assets/logo-buet.svg" alt="BUET" width="316" height="316"></li>
+          <li><img src="assets/logo-nhf.png" alt="National Heart Foundation of Bangladesh" width="331" height="397"></li>
+        </ul>
       </div>
       <ul class="preclin-stats">
         <li><b data-cms="pre.stat1.value">5</b><span data-cms="pre.stat1.label">preclinical studies</span></li>
@@ -931,7 +941,7 @@ function renderPlans() {
   document.getElementById("plans").innerHTML = PLANS[size].filter(pl => PRODUCTS[pl.sku] && PRODUCTS[pl.sku].active !== false).map(pl => {
     const p = PRODUCTS[pl.sku];
     const soldOut = PRODUCTS[pl.sku].unit > LIVE.available[sizeOf(pl.sku)];
-    const imgs = '<img src="assets/bottle-clear-v2.webp" alt="">'.repeat(pl.show);
+    const imgs = '<img src="assets/bottle-clear-v3.webp" alt="">'.repeat(pl.show);
     const saving = p.was > p.price;
     return `<article class="plan${pl.best ? " best" : ""}${soldOut ? " soldout" : ""}" data-sku="${esc(pl.sku)}">
       ${pl.badge ? `<span class="badge${pl.soft ? " soft" : ""}">${esc(pl.badge)}</span>` : ""}
@@ -978,7 +988,7 @@ function renderCart() {
   $("cartItems").innerHTML = skus.map(k => {
     const p = PRODUCTS[k], q = cart[k];
     return `<div class="line">
-      <div class="thumb"><img src="assets/bottle-clear-v2.webp" alt=""></div>
+      <div class="thumb"><img src="assets/bottle-clear-v3.webp" alt=""></div>
       <div><h4>${esc(p.name)}</h4><div class="lp">${tk(p.price)} ${p.was > p.price ? `<s>${tk(p.was)}</s>` : ""}</div>
         <div class="qty"><button aria-label="Decrease" data-dec="${esc(k)}">−</button><span>${q}</span><button aria-label="Increase" data-inc="${esc(k)}">+</button></div></div>
       <div><div class="lt">${tk(p.price * q)}</div><button class="rm" data-rm="${esc(k)}">Remove</button></div>
