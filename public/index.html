@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Super Water: Everyday hydration, re-engineered | Aquanimity</title>
-<meta name="description" content="Super Water by Aquanimity: everyday hydration, re-engineered. Powered by Theraeon HD, a patented multimineral blend (Patent File No. BD/P/2023/314) developed with BUET ABRI and studied in a randomised controlled trial at CGHR, Diabetic Association of Bangladesh.">
+<meta name="description" content="Super Water by Aquanimity: everyday hydration, re-engineered. Powered by Theraeon HD, a patented multimineral blend (Patent File No. BD/P/2023/314) developed by UC Berkeley Applied Bioengineering faculty, formulated at BUET ABRI and studied in a randomised controlled trial at CGHR, Diabetic Association of Bangladesh.">
 <meta property="og:title" content="Super Water: Everyday hydration, re-engineered">
 <meta property="og:description" content="Theraeon HD multimineral water by Aquanimity. Zero calories. From Tk 30.">
 <meta property="og:type" content="website">
@@ -80,6 +80,13 @@ a{color:inherit}
 .nav-links a{display:block;padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;transition:background .2s}
 .nav-links a:hover,.nav-links a.active{background:rgba(0,180,211,.14)}
 .nav-right{display:flex;align-items:center;gap:10px}
+.lang-btn{height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:rgba(255,255,255,.6);font-weight:700;font-size:15px;font-family:"Noto Sans Bengali","Red Hat Display",sans-serif;color:var(--navy);cursor:pointer;transition:background .2s,border-color .2s}
+.lang-btn:hover{background:#fff;border-color:var(--navy)}
+html[lang=bn] .lang-btn{font-family:"Red Hat Display",sans-serif}
+html[lang=bn] body{font-family:"Noto Sans Bengali","Red Hat Display",system-ui,sans-serif}
+html[lang=bn] body *{letter-spacing:0!important}
+html[lang=bn] .h2,html[lang=bn] h3,html[lang=bn] .tagline,html[lang=bn] .big-label,html[lang=bn] .trial-top h3,html[lang=bn] .preclin h3,html[lang=bn] .footer-hero .h2{line-height:1.3}
+html[lang=bn] .ing-card .bn{display:none}
 .cart-btn{position:relative;display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 18px 0 14px;border-radius:999px;background:var(--navy);color:#fff;font-weight:700;font-size:15px}
 .cart-btn svg{width:20px;height:20px}
 .cart-count{min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--cyan);color:var(--navy);font-size:12px;font-weight:900;display:inline-grid;place-items:center;transition:transform .3s var(--ease)}
@@ -516,14 +523,15 @@ body.cart-open .drawer{transform:none;visibility:visible}
   <div class="wrap nav-in">
     <div class="brand"><a href="https://aquanimitygroup.com" aria-label="Aquanimity (aquanimitygroup.com)"><img class="aq" src="assets/aquanimity.svg" alt="Aquanimity"></a><a class="sw" href="#top" aria-label="Super Water — back to top"><img src="assets/sw-en-v2.svg" alt="" width="769" height="337"></a></div>
     <ul class="nav-links" id="navLinks">
-      <li><a href="#ingredients">Ingredients</a></li>
-      <li><a href="#science">Science</a></li>
-      <li><a href="#shop">Shop</a></li>
+      <li><a href="#ingredients" data-i18n="nav.ingredients">Ingredients</a></li>
+      <li><a href="#science" data-i18n="nav.science">Science</a></li>
+      <li><a href="#shop" data-i18n="nav.shop">Shop</a></li>
     </ul>
     <div class="nav-right">
+      <button class="lang-btn" id="langBtn" type="button">বাংলা</button>
       <button class="cart-btn" id="cartBtn" aria-label="Open cart">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
-        <span class="cart-label">Cart</span>
+        <span class="cart-label" data-i18n="cart">Cart</span>
         <span class="cart-count" id="cartCount" aria-live="polite">0</span>
       </button>
       <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
@@ -564,7 +572,7 @@ body.cart-open .drawer{transform:none;visibility:visible}
       <li class="rv d2"><strong class="word" data-cms="hero.fact2_value">Clinically proven</strong><span data-cms="hero.fact2_label">in a randomised controlled trial at CGHR, BADAS</span></li>
     </ul>
   </div>
-  <div class="scroll-cue" aria-hidden="true">Scroll<i></i></div>
+  <div class="scroll-cue" aria-hidden="true"><span data-i18n="scroll">Scroll</span><i></i></div>
 </section>
 
 <div class="marquee" aria-hidden="true">
@@ -635,7 +643,7 @@ body.cart-open .drawer{transform:none;visibility:visible}
         <div class="eyebrow rv" data-cms="sci.eyebrow">The science</div>
         <h2 class="h2 rv d1" id="sciTitle" style="margin-top:14px" data-cms="sci.title">Mineral science. Human evidence.</h2>
       </div>
-      <p class="lede rv d2" data-cms="sci.lede">Theraeon HD was developed with BUET's Applied Bioengineering Research Incubator, tested across multiple preclinical studies, then studied in a randomised controlled trial at the Centre for Global Health Research, the research wing of the Diabetic Association of Bangladesh.</p>
+      <p class="lede rv d2" data-cms="sci.lede">Theraeon HD was developed by the faculty of the Dept. of Applied Bioengineering at UC Berkeley, formulated at the BUET's Applied Bioengineering Research Incubator (ABRI), preclinically evaluated at Bangladesh University in collaboration with the National Heart Foundation, clinically tested at the Centre for Global Health Research, the research wing of the Diabetic Association of Bangladesh.</p>
     </div>
 
     <div class="collab">
@@ -643,7 +651,7 @@ body.cart-open .drawer{transform:none;visibility:visible}
         <div class="logo-tile"><img src="assets/logo-buet.svg" alt="BUET logo"></div>
         <div><div class="role" data-cms="sci.c1.role">Formulation partner</div>
           <h3 data-cms="sci.c1.title">BUET ABRI</h3>
-          <p data-cms="sci.c1.text">Theraeon HD was developed in collaboration with the Applied Bioengineering Research Incubator at Bangladesh University of Engineering and Technology (BUET).</p></div>
+          <p data-cms="sci.c1.text">Theraeon HD was formulated at the Applied Bioengineering Research Incubator (ABRI) at Bangladesh University of Engineering and Technology (BUET).</p></div>
       </article>
       <article class="collab-card rv d1">
         <div class="logo-tile duo"><img src="assets/logo-cghr.svg" alt="CGHR logo"><img src="assets/logo-badas.png" alt="Diabetic Association of Bangladesh logo"></div>
@@ -656,7 +664,7 @@ body.cart-open .drawer{transform:none;visibility:visible}
 
     <div class="pipeline" id="pipeline">
       <div class="bar"></div>
-      <div class="step done rv"><div class="dot">✓</div><h3 data-cms="sci.s1.title">Formulation</h3><p data-cms="sci.s1.text">Theraeon HD, developed with BUET ABRI.</p><span class="tag" data-cms="sci.s1.tag">Complete</span></div>
+      <div class="step done rv"><div class="dot">✓</div><h3 data-cms="sci.s1.title">Formulation</h3><p data-cms="sci.s1.text">Theraeon HD, formulated at BUET ABRI.</p><span class="tag" data-cms="sci.s1.tag">Complete</span></div>
       <div class="step done rv d1"><div class="dot">✓</div><h3 data-cms="sci.s2.title">Preclinical</h3><p data-cms="sci.s2.text">Safety and efficacy tested across five preclinical studies.</p><span class="tag" data-cms="sci.s2.tag">Complete</span></div>
       <div class="step done rv d2"><div class="dot">✓</div><h3 data-cms="sci.s3.title">Clinical trial</h3><p data-cms="sci.s3.text">12-week randomised controlled trial at CGHR, BADAS.</p><span class="tag" data-cms="sci.s3.tag">Complete</span></div>
     </div>
@@ -689,7 +697,7 @@ body.cart-open .drawer{transform:none;visibility:visible}
       <div class="trial-grid">
         <div class="trial-hero">
           <div class="big"><b data-cms="trial.big">3.53</b><span><span data-cms="trial.unit">mmol/L</span><br><strong data-cms="trial.vs">lower vs control*</strong></span></div>
-          <p class="big-label"><span data-cms="trial.big_label">Post-meal glucose at 12 weeks</span><span class="tip"><button type="button" class="tip-btn" aria-label="What is post-meal glucose?" aria-describedby="tip-ppg" aria-expanded="false">?</button><span class="tip-pop" role="tooltip" id="tip-ppg"><b>What it is</b><span data-cms="tip.ppg.what">Post-meal glucose is your blood sugar about two hours after eating. It shows how quickly your body clears the sugar from a meal.</span><b>Why it matters</b><span data-cms="tip.ppg.why">In people with diabetes, big blood sugar spikes after meals are linked to damage to the heart and blood vessels over time. In people without diabetes, blood sugar normally rises a little after eating and returns to a healthy range within a couple of hours.</span><b>In the trial</b><span data-cms="tip.ppg.trial">After 12 weeks, adults with type 2 diabetes who drank Super Water had post-meal glucose 3.53 mmol/L lower than those who drank standard water, about 25% lower.</span><small>The trial studied adults with type 2 diabetes and high blood pressure.</small></span></span> <span class="pct" data-cms="trial.pct">≈25% lower</span></p>
+          <p class="big-label"><span data-cms="trial.big_label">Post-meal glucose at 12 weeks</span><span class="tip"><button type="button" class="tip-btn" aria-label="What is post-meal glucose?" aria-describedby="tip-ppg" aria-expanded="false">?</button><span class="tip-pop" role="tooltip" id="tip-ppg"><b data-i18n="tip.what">What it is</b><span data-cms="tip.ppg.what">Post-meal glucose is your blood sugar about two hours after eating. It shows how quickly your body clears the sugar from a meal.</span><b data-i18n="tip.why">Why it matters</b><span data-cms="tip.ppg.why">In people with diabetes, big blood sugar spikes after meals are linked to damage to the heart and blood vessels over time. In people without diabetes, blood sugar normally rises a little after eating and returns to a healthy range within a couple of hours.</span><b data-i18n="tip.trial">In the trial</b><span data-cms="tip.ppg.trial">After 12 weeks, adults with type 2 diabetes who drank Super Water had post-meal glucose 3.53 mmol/L lower than those who drank standard water, about 25% lower.</span><small data-i18n="tip.note">The trial studied adults with type 2 diabetes and high blood pressure.</small></span></span> <span class="pct" data-cms="trial.pct">≈25% lower</span></p>
           <p class="fine" data-cms="trial.fine">*Adjusted mean difference −3.53 mmol/L · 95% CI −4.86 to −2.19 · p&lt;0.001. Percentage relative to the control group's week-12 mean of 13.85 mmol/L.</p>
           <ul class="trial-stats">
             <li><b data-cms="trial.st1.value">148</b><span data-cms="trial.st1.label">adults randomised</span><small data-cms="trial.st1.small">76 Super Water / 72 control</small></li>
@@ -699,7 +707,7 @@ body.cart-open .drawer{transform:none;visibility:visible}
         </div>
         <figure class="chart">
           <figcaption><b data-cms="trial.chart_title">Post-meal glucose over 12 weeks</b><span data-cms="trial.chart_sub">Group means, mmol/L</span></figcaption>
-          <div class="legend"><span><i class="sw-line"></i>Super Water</span><span><i class="ctl-line"></i>Standard water</span></div>
+          <div class="legend"><span><i class="sw-line"></i><span data-i18n="legend.sw">Super Water</span></span><span><i class="ctl-line"></i><span data-i18n="legend.std">Standard water</span></span></div>
           <svg viewBox="0 0 430 230" role="img" aria-label="Post-meal glucose fell from 14.47 to 10.61 mmol/L with Super Water, and from 14.49 to 13.85 mmol/L with standard water.">
             <g class="grid">
               <line x1="40" x2="400" y1="20" y2="20"/><line x1="40" x2="400" y1="70" y2="70"/><line x1="40" x2="400" y1="120" y2="120"/><line x1="40" x2="400" y1="170" y2="170"/>
@@ -712,7 +720,7 @@ body.cart-open .drawer{transform:none;visibility:visible}
             <text class="val ctl-t" x="380" y="78">13.85</text>
             <text class="val sw-t" x="380" y="159">10.61</text>
             <text class="val base" x="70" y="42" text-anchor="middle">14.5</text>
-            <g class="xlab"><text x="70" y="215" text-anchor="middle">Baseline</text><text x="370" y="215" text-anchor="middle">Week 12</text></g>
+            <g class="xlab"><text x="70" y="215" text-anchor="middle" data-i18n="chart.base">Baseline</text><text x="370" y="215" text-anchor="middle" data-i18n="chart.w12">Week 12</text></g>
           </svg>
           <p class="fine" data-cms="trial.chart_fine">Unadjusted group means. Baseline 14.47 vs 14.49 mmol/L. Two measured visits; lines are guides only.</p>
         </figure>
@@ -720,11 +728,11 @@ body.cart-open .drawer{transform:none;visibility:visible}
       <div class="more">
         <h4 data-cms="more.title">More reductions seen in the trial</h4>
         <ul class="more-grid">
-          <li><b><span data-cms="more.1.value">−1.42</span><span class="u" data-cms="more.1.unit">mmol/L</span></b><div class="m-head"><p data-cms="more.1.label">Fasting glucose</p><span class="tip"><button type="button" class="tip-btn" aria-label="What is fasting glucose?" aria-describedby="tip-fpg" aria-expanded="false">?</button><span class="tip-pop" role="tooltip" id="tip-fpg"><b>What it is</b><span data-cms="tip.fpg.what">Fasting glucose is your blood sugar after at least 8 hours without food, usually measured first thing in the morning.</span><b>Why it matters</b><span data-cms="tip.fpg.why">It is one of the main tests doctors use to diagnose and monitor diabetes. For people without diabetes it usually stays below 5.6 mmol/L; readings between 5.6 and 6.9 mmol/L can be an early warning sign of prediabetes.</span><b>In the trial</b><span data-cms="tip.fpg.trial">In the trial's intention-to-treat analysis, fasting glucose was 1.42 mmol/L lower with Super Water than with standard water after 12 weeks.</span><small>The trial studied adults with type 2 diabetes and high blood pressure.</small></span></span></div><small data-cms="more.1.small">vs control · intention-to-treat analysis · p=0.007</small></li>
-          <li><b><span data-cms="more.2.value">−0.51</span><span class="u" data-cms="more.2.unit">%</span></b><div class="m-head"><p data-cms="more.2.label">HbA1c</p><span class="tip"><button type="button" class="tip-btn" aria-label="What is HbA1c?" aria-describedby="tip-hba1c" aria-expanded="false">?</button><span class="tip-pop" role="tooltip" id="tip-hba1c"><b>What it is</b><span data-cms="tip.hba1c.what">HbA1c shows your average blood sugar over the past two to three months, as the percentage of haemoglobin in your red blood cells that has sugar attached.</span><b>Why it matters</b><span data-cms="tip.hba1c.why">Doctors use it to diagnose diabetes (6.5% or higher) and to check long-term control. In people without diabetes it is usually below 5.7%. Lower HbA1c in people with diabetes is linked to fewer long-term complications.</span><b>In the trial</b><span data-cms="tip.hba1c.trial">In the Super Water group, HbA1c went down by 0.51 percentage points from the start of the trial to week 12.</span><small>The trial studied adults with type 2 diabetes and high blood pressure.</small></span></span></div><small data-cms="more.2.small">Super Water group, baseline to week 12</small></li>
-          <li><b><span data-cms="more.3.value">−6.76</span><span class="u" data-cms="more.3.unit">mmHg</span></b><div class="m-head"><p data-cms="more.3.label">Systolic blood pressure</p><span class="tip"><button type="button" class="tip-btn" aria-label="What is systolic blood pressure?" aria-describedby="tip-sbp" aria-expanded="false">?</button><span class="tip-pop" role="tooltip" id="tip-sbp"><b>What it is</b><span data-cms="tip.sbp.what">Systolic blood pressure is the top number in a blood pressure reading: the pressure in your arteries each time your heart beats.</span><b>Why it matters</b><span data-cms="tip.sbp.why">High blood pressure raises the risk of heart attack, stroke and kidney disease for everyone, and it often comes together with diabetes. For most adults, a reading below 120/80 mmHg is considered healthy.</span><b>In the trial</b><span data-cms="tip.sbp.trial">In the Super Water group, systolic blood pressure went down by 6.76 mmHg from the start of the trial to week 12.</span><small>The trial studied adults with type 2 diabetes and high blood pressure.</small></span></span></div><small data-cms="more.3.small">Super Water group, baseline to week 12</small></li>
-          <li><b><span data-cms="more.4.value">−5.64</span><span class="u" data-cms="more.4.unit">mmHg</span></b><div class="m-head"><p data-cms="more.4.label">Diastolic blood pressure</p><span class="tip"><button type="button" class="tip-btn" aria-label="What is diastolic blood pressure?" aria-describedby="tip-dbp" aria-expanded="false">?</button><span class="tip-pop" role="tooltip" id="tip-dbp"><b>What it is</b><span data-cms="tip.dbp.what">Diastolic blood pressure is the bottom number in a blood pressure reading: the pressure in your arteries while your heart rests between beats.</span><b>Why it matters</b><span data-cms="tip.dbp.why">Like the top number, a high bottom number strains the heart and blood vessels over time. For most adults, below 80 mmHg is considered healthy.</span><b>In the trial</b><span data-cms="tip.dbp.trial">In the Super Water group, diastolic blood pressure went down by 5.64 mmHg from the start of the trial to week 12.</span><small>The trial studied adults with type 2 diabetes and high blood pressure.</small></span></span></div><small data-cms="more.4.small">Super Water group, baseline to week 12</small></li>
-          <li><b><span data-cms="more.5.value">−1.89</span><span class="u" data-cms="more.5.unit">kg</span></b><div class="m-head"><p data-cms="more.5.label">Body weight</p><span class="tip"><button type="button" class="tip-btn" aria-label="What is body weight?" aria-describedby="tip-wt" aria-expanded="false">?</button><span class="tip-pop" role="tooltip" id="tip-wt"><b>What it is</b><span data-cms="tip.wt.what">Body weight measured in kilograms at the start of the trial and again at week 12.</span><b>Why it matters</b><span data-cms="tip.wt.why">Extra body weight makes it harder for the body to use insulin and tends to raise blood pressure. For people with or without diabetes, even a small weight loss can help blood sugar and blood pressure.</span><b>In the trial</b><span data-cms="tip.wt.trial">In the Super Water group, body weight went down by 1.89 kg on average from the start of the trial to week 12.</span><small>The trial studied adults with type 2 diabetes and high blood pressure.</small></span></span></div><small data-cms="more.5.small">Super Water group, baseline to week 12</small></li>
+          <li><b><span data-cms="more.1.value">−1.42</span><span class="u" data-cms="more.1.unit">mmol/L</span></b><div class="m-head"><p data-cms="more.1.label">Fasting glucose</p><span class="tip"><button type="button" class="tip-btn" aria-label="What is fasting glucose?" aria-describedby="tip-fpg" aria-expanded="false">?</button><span class="tip-pop" role="tooltip" id="tip-fpg"><b data-i18n="tip.what">What it is</b><span data-cms="tip.fpg.what">Fasting glucose is your blood sugar after at least 8 hours without food, usually measured first thing in the morning.</span><b data-i18n="tip.why">Why it matters</b><span data-cms="tip.fpg.why">It is one of the main tests doctors use to diagnose and monitor diabetes. For people without diabetes it usually stays below 5.6 mmol/L; readings between 5.6 and 6.9 mmol/L can be an early warning sign of prediabetes.</span><b data-i18n="tip.trial">In the trial</b><span data-cms="tip.fpg.trial">In the trial's intention-to-treat analysis, fasting glucose was 1.42 mmol/L lower with Super Water than with standard water after 12 weeks.</span><small data-i18n="tip.note">The trial studied adults with type 2 diabetes and high blood pressure.</small></span></span></div><small data-cms="more.1.small">vs control · intention-to-treat analysis · p=0.007</small></li>
+          <li><b><span data-cms="more.2.value">−0.51</span><span class="u" data-cms="more.2.unit">%</span></b><div class="m-head"><p data-cms="more.2.label">HbA1c</p><span class="tip"><button type="button" class="tip-btn" aria-label="What is HbA1c?" aria-describedby="tip-hba1c" aria-expanded="false">?</button><span class="tip-pop" role="tooltip" id="tip-hba1c"><b data-i18n="tip.what">What it is</b><span data-cms="tip.hba1c.what">HbA1c shows your average blood sugar over the past two to three months, as the percentage of haemoglobin in your red blood cells that has sugar attached.</span><b data-i18n="tip.why">Why it matters</b><span data-cms="tip.hba1c.why">Doctors use it to diagnose diabetes (6.5% or higher) and to check long-term control. In people without diabetes it is usually below 5.7%. Lower HbA1c in people with diabetes is linked to fewer long-term complications.</span><b data-i18n="tip.trial">In the trial</b><span data-cms="tip.hba1c.trial">In the Super Water group, HbA1c went down by 0.51 percentage points from the start of the trial to week 12.</span><small data-i18n="tip.note">The trial studied adults with type 2 diabetes and high blood pressure.</small></span></span></div><small data-cms="more.2.small">Super Water group, baseline to week 12</small></li>
+          <li><b><span data-cms="more.3.value">−6.76</span><span class="u" data-cms="more.3.unit">mmHg</span></b><div class="m-head"><p data-cms="more.3.label">Systolic blood pressure</p><span class="tip"><button type="button" class="tip-btn" aria-label="What is systolic blood pressure?" aria-describedby="tip-sbp" aria-expanded="false">?</button><span class="tip-pop" role="tooltip" id="tip-sbp"><b data-i18n="tip.what">What it is</b><span data-cms="tip.sbp.what">Systolic blood pressure is the top number in a blood pressure reading: the pressure in your arteries each time your heart beats.</span><b data-i18n="tip.why">Why it matters</b><span data-cms="tip.sbp.why">High blood pressure raises the risk of heart attack, stroke and kidney disease for everyone, and it often comes together with diabetes. For most adults, a reading below 120/80 mmHg is considered healthy.</span><b data-i18n="tip.trial">In the trial</b><span data-cms="tip.sbp.trial">In the Super Water group, systolic blood pressure went down by 6.76 mmHg from the start of the trial to week 12.</span><small data-i18n="tip.note">The trial studied adults with type 2 diabetes and high blood pressure.</small></span></span></div><small data-cms="more.3.small">Super Water group, baseline to week 12</small></li>
+          <li><b><span data-cms="more.4.value">−5.64</span><span class="u" data-cms="more.4.unit">mmHg</span></b><div class="m-head"><p data-cms="more.4.label">Diastolic blood pressure</p><span class="tip"><button type="button" class="tip-btn" aria-label="What is diastolic blood pressure?" aria-describedby="tip-dbp" aria-expanded="false">?</button><span class="tip-pop" role="tooltip" id="tip-dbp"><b data-i18n="tip.what">What it is</b><span data-cms="tip.dbp.what">Diastolic blood pressure is the bottom number in a blood pressure reading: the pressure in your arteries while your heart rests between beats.</span><b data-i18n="tip.why">Why it matters</b><span data-cms="tip.dbp.why">Like the top number, a high bottom number strains the heart and blood vessels over time. For most adults, below 80 mmHg is considered healthy.</span><b data-i18n="tip.trial">In the trial</b><span data-cms="tip.dbp.trial">In the Super Water group, diastolic blood pressure went down by 5.64 mmHg from the start of the trial to week 12.</span><small data-i18n="tip.note">The trial studied adults with type 2 diabetes and high blood pressure.</small></span></span></div><small data-cms="more.4.small">Super Water group, baseline to week 12</small></li>
+          <li><b><span data-cms="more.5.value">−1.89</span><span class="u" data-cms="more.5.unit">kg</span></b><div class="m-head"><p data-cms="more.5.label">Body weight</p><span class="tip"><button type="button" class="tip-btn" aria-label="What is body weight?" aria-describedby="tip-wt" aria-expanded="false">?</button><span class="tip-pop" role="tooltip" id="tip-wt"><b data-i18n="tip.what">What it is</b><span data-cms="tip.wt.what">Body weight measured in kilograms at the start of the trial and again at week 12.</span><b data-i18n="tip.why">Why it matters</b><span data-cms="tip.wt.why">Extra body weight makes it harder for the body to use insulin and tends to raise blood pressure. For people with or without diabetes, even a small weight loss can help blood sugar and blood pressure.</span><b data-i18n="tip.trial">In the trial</b><span data-cms="tip.wt.trial">In the Super Water group, body weight went down by 1.89 kg on average from the start of the trial to week 12.</span><small data-i18n="tip.note">The trial studied adults with type 2 diabetes and high blood pressure.</small></span></span></div><small data-cms="more.5.small">Super Water group, baseline to week 12</small></li>
         </ul>
       </div>
     </article>
@@ -732,7 +740,7 @@ body.cart-open .drawer{transform:none;visibility:visible}
     <div class="context">
       <h4 data-cms="ctx.title">About the study</h4>
       <p data-cms="ctx.text">A 12-week, single-centre, participant-blinded randomised controlled trial of Super Water with Theraeon HD in adults with type 2 diabetes and hypertension, conducted at CGHR, Diabetic Association of Bangladesh. The manuscript is under peer review at Health Science Reports, published by Wiley.</p>
-      <p class="src">Bhowmik B. et al., <i>Effect of Multi-Mineral Drinking Water on Postprandial Glycaemia in Adults with Type 2 Diabetes and Hypertension in Bangladesh: A Randomised Controlled Trial</i>. Trial registration <a href="https://www.isrctn.com/ISRCTN13257145" target="_blank" rel="noopener">ISRCTN13257145</a> · Ethics approval BADAS-ERC/EC/25/62.</p>
+      <p class="src">Bhowmik B. et al., <i>Effect of Multi-Mineral Drinking Water on Postprandial Glycaemia in Adults with Type 2 Diabetes and Hypertension in Bangladesh: A Randomised Controlled Trial</i>. <span data-i18n="ref.reg">Trial registration</span> <a href="https://www.isrctn.com/ISRCTN13257145" target="_blank" rel="noopener">ISRCTN13257145</a> · <span data-i18n="ref.ethics">Ethics approval</span> BADAS-ERC/EC/25/62.</p>
     </div>
 
     <p class="disclaimer" data-cms="disclaimer">Super Water is an enhanced water. It is not a medicine and is not intended to diagnose, treat, cure or prevent any disease. If you have diabetes, high blood pressure or another medical condition, keep taking your prescribed treatment and talk to your doctor.</p>
@@ -748,8 +756,8 @@ body.cart-open .drawer{transform:none;visibility:visible}
       <p class="lede rv d2" data-cms="shop.lede">Try a bottle, cover a whole day, or stock up for the month. Launch prices for a limited time.</p>
       <div class="toggle rv d3" role="group" aria-label="Bottle size">
         <span class="pill" id="pill"></span>
-        <button type="button" data-size="500" aria-pressed="true">500 mL</button>
-        <button type="button" data-size="2000" aria-pressed="false">2 L</button>
+        <button type="button" data-size="500" aria-pressed="true" data-i18n="size.500">500 mL</button>
+        <button type="button" data-size="2000" aria-pressed="false" data-i18n="size.2000">2 L</button>
       </div>
     </div>
 
@@ -774,7 +782,7 @@ body.cart-open .drawer{transform:none;visibility:visible}
   </div>
   <div class="wrap footer-bottom">
     <div class="brand"><a href="https://aquanimitygroup.com" aria-label="Aquanimity (aquanimitygroup.com)"><img class="aq" src="assets/aquanimity-white.svg" alt="Aquanimity"></a><a class="sw" href="#top" aria-label="Super Water — back to top"><img src="assets/sw-en-v2.svg" alt="" width="769" height="337"></a></div>
-    <nav aria-label="Footer"><a href="#ingredients">Ingredients</a><a href="#science">Science</a><a href="#shop">Shop</a></nav>
+    <nav aria-label="Footer"><a href="#ingredients" data-i18n="nav.ingredients">Ingredients</a><a href="#science" data-i18n="nav.science">Science</a><a href="#shop" data-i18n="nav.shop">Shop</a></nav>
     <span data-cms="footer.copyright">© Aquanimity Group. 2026</span>
   </div>
 </footer>
@@ -788,27 +796,27 @@ body.cart-open .drawer{transform:none;visibility:visible}
   <div class="cart-items" id="cartItems"></div>
 
   <form class="co" id="checkoutForm" hidden novalidate>
-    <button type="button" class="co-back" id="backToCart">← Back to cart</button>
-    <h3>Delivery details</h3>
-    <label for="coName">Full name</label>
+    <button type="button" class="co-back" id="backToCart" data-i18n="co.back">← Back to cart</button>
+    <h3 data-i18n="co.details">Delivery details</h3>
+    <label for="coName" data-i18n="co.name">Full name</label>
     <input id="coName" name="name" autocomplete="name" required maxlength="80">
-    <label for="coPhone">Mobile number</label>
+    <label for="coPhone" data-i18n="co.phone">Mobile number</label>
     <input id="coPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01XXXXXXXXX" required maxlength="20">
-    <label for="coAddress">Delivery address</label>
-    <textarea id="coAddress" name="address" rows="2" autocomplete="street-address" required maxlength="300" placeholder="House, road, area"></textarea>
-    <label for="coCity">Area or city</label>
+    <label for="coAddress" data-i18n="co.address">Delivery address</label>
+    <textarea id="coAddress" name="address" rows="2" autocomplete="street-address" required maxlength="300" placeholder="House, road, area" data-i18n-ph="co.address_ph"></textarea>
+    <label for="coCity" data-i18n="co.city">Area or city</label>
     <input id="coCity" name="city" autocomplete="address-level2" required maxlength="60">
     <select id="coCitySelect" aria-label="Area or city" hidden></select>
-    <label for="coEmail">Email <span class="opt" id="coEmailOpt">(optional)</span></label>
+    <label for="coEmail"><span data-i18n="co.email">Email</span> <span class="opt" id="coEmailOpt">(optional)</span></label>
     <input id="coEmail" name="email" type="email" autocomplete="email" maxlength="120">
-    <label for="coNote">Note for delivery <span class="opt">(optional)</span></label>
+    <label for="coNote"><span data-i18n="co.note">Note for delivery</span> <span class="opt" data-i18n="co.optional">(optional)</span></label>
     <input id="coNote" name="note" maxlength="300">
-    <h3>Payment</h3>
+    <h3 data-i18n="co.payment">Payment</h3>
     <div class="co-methods" id="coMethods" role="radiogroup" aria-label="Payment method"></div>
     <div class="co-sum">
-      <div class="row"><span>Items</span><span id="coSub"></span></div>
-      <div class="row"><span>Delivery</span><span id="coDel"></span></div>
-      <div class="row total"><span>Total</span><span id="coTotal"></span></div>
+      <div class="row"><span data-i18n="co.items">Items</span><span id="coSub"></span></div>
+      <div class="row"><span data-i18n="co.delivery">Delivery</span><span id="coDel"></span></div>
+      <div class="row total"><span data-i18n="co.total">Total</span><span id="coTotal"></span></div>
     </div>
     <p class="co-err" id="coErr" role="alert"></p>
     <button class="btn btn-primary" type="submit" id="placeOrder">Place order</button>
@@ -816,22 +824,23 @@ body.cart-open .drawer{transform:none;visibility:visible}
 
   <div class="co-done" id="orderDone" hidden>
     <svg viewBox="0 0 600 488" aria-hidden="true"><use href="#q" fill="url(#qGrad)"/></svg>
-    <h3>Order placed</h3>
+    <h3 data-i18n="done.title">Order placed</h3>
     <p class="code" id="doneCode"></p>
     <p id="doneMsg"></p>
-    <a class="btn btn-ghost" id="doneLink" href="#">View your order</a>
+    <a class="btn btn-ghost" id="doneLink" href="#" data-i18n="done.view">View your order</a>
   </div>
 
   <footer id="cartFoot">
-    <div class="row"><span>Subtotal</span><span id="sub"></span></div>
-    <div class="row saved"><span>You save</span><span id="saved"></span></div>
-    <div class="row total"><span>Total</span><span id="total"></span></div>
-    <button class="btn btn-primary" id="checkout">Checkout</button>
-    <small id="checkoutNote">Delivery charge shown at checkout.</small>
+    <div class="row"><span data-i18n="cart.subtotal">Subtotal</span><span id="sub"></span></div>
+    <div class="row saved"><span data-i18n="cart.save">You save</span><span id="saved"></span></div>
+    <div class="row total"><span data-i18n="cart.total">Total</span><span id="total"></span></div>
+    <button class="btn btn-primary" id="checkout" data-i18n="cart.checkout">Checkout</button>
+    <small id="checkoutNote" data-i18n="cart.note">Delivery charge shown at checkout.</small>
   </footer>
 </aside>
 <div class="toast" id="toast" role="status"></div>
 
+<script src="assets/i18n-bn.js"></script>
 <script>
 /* =========================================================
    PRICES. Edit here. All amounts in Taka.
@@ -846,7 +855,16 @@ const PRODUCTS = {
   "case-2000":  { name: "Case · 6 × 2 L",         unit: 6,  size: "2 L",    price: 540,  was: 600  },
   "case5-2000": { name: "5 cases · 30 × 2 L",     unit: 30, size: "2 L",    price: 2700, was: 3000 },
 };
-const tk = n => "Tk " + n.toLocaleString("en-IN");
+/* ---------- language (English / বাংলা) ---------- */
+const BN = window.SW_BN || null;
+let LANG = "en";
+try { LANG = new URLSearchParams(location.search).get("lang") || localStorage.getItem("sw-lang") || "en"; } catch (e) {}
+if (LANG !== "bn" || !BN) LANG = "en";
+const isBn = () => LANG === "bn";
+const t = (key, en) => (isBn() && BN.ui[key]) || en;
+const bnDigits = (v) => String(v).replace(/[0-9]/g, (d) => "০১২৩৪৫৬৭৮৯"[d]);
+const num = (n) => (isBn() ? bnDigits(n.toLocaleString("en-IN")) : n.toLocaleString("en-IN"));
+const tk = n => (isBn() ? "৳" : "Tk ") + num(n);
 
 /* ---------- preloader ---------- */
 window.addEventListener("load", () => setTimeout(() => document.getElementById("loader").classList.add("done"), 1300));
@@ -896,7 +914,7 @@ function setActive(i) {
   dots.forEach((d, j) => d.classList.toggle("on", j === i));
   ingBottle.style.transform = `rotate(${c.dataset.rot}deg) translateY(${i % 2 ? -10 : 10}px)`;
   symBox.classList.add("swap");
-  setTimeout(() => { sym.textContent = c.dataset.sym; sym.classList.toggle("long", c.dataset.sym.length > 7); symLabel.innerHTML = c.dataset.label; symBox.classList.remove("swap"); }, 180);
+  setTimeout(() => { const sy = (isBn() && BN.minerals[c.dataset.sym]) || c.dataset.sym; sym.textContent = sy; sym.classList.toggle("long", sy.length > 7); symLabel.textContent = (isBn() && BN.minerals[c.dataset.label]) || c.dataset.label; symBox.classList.remove("swap"); }, 180);
 }
 // The active card is the last one whose top has crossed the middle of the screen.
 function pickCard() {
@@ -952,19 +970,20 @@ const tick = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-
 function renderPlans() {
   document.getElementById("plans").innerHTML = PLANS[size].filter(pl => PRODUCTS[pl.sku] && PRODUCTS[pl.sku].active !== false).map(pl => {
     const p = PRODUCTS[pl.sku];
+    const L = isBn() ? Object.assign({}, pl, BN.plans[pl.sku] || {}) : pl;
     const soldOut = PRODUCTS[pl.sku].unit > LIVE.available[sizeOf(pl.sku)];
     const imgs = '<img src="assets/bottle-clear-v4.webp" alt="">'.repeat(pl.show);
     const saving = p.was > p.price;
     return `<article class="plan${pl.best ? " best" : ""}${soldOut ? " soldout" : ""}" data-sku="${esc(pl.sku)}">
-      ${pl.badge ? `<span class="badge${pl.soft ? " soft" : ""}">${esc(pl.badge)}</span>` : ""}
-      <div class="plan-visual${size === "2000" ? " two-l" : ""}"><span class="size-tag">${esc(p.size)}</span>${pl.x ? `<span class="x">${esc(pl.x)}</span>` : ""}
+      ${L.badge ? `<span class="badge${pl.soft ? " soft" : ""}">${esc(L.badge)}</span>` : ""}
+      <div class="plan-visual${size === "2000" ? " two-l" : ""}"><span class="size-tag">${esc(t("size." + sizeOf(pl.sku), p.size))}</span>${pl.x ? `<span class="x">${esc(isBn() ? bnDigits(pl.x) : pl.x)}</span>` : ""}
         <div class="stack">${imgs}</div></div>
-      <h3>${esc(pl.title)}</h3>
-      <p class="sub">${esc(pl.sub)}</p>
-      <div class="price"><span class="now"><small>Tk</small>${p.price.toLocaleString("en-IN")}</span>${saving ? `<s>${tk(p.was)}</s><span class="save">Save ${tk(p.was - p.price)}</span>` : ""}</div>
-      <div class="per">${p.unit > 1 ? `${tk(+(p.price / p.unit).toFixed(2))} per bottle` : saving ? `Regular price ${tk(p.was)}` : "&nbsp;"}</div>
-      <ul>${pl.bullets.filter(Boolean).map(t => `<li>${tick}${esc(t)}</li>`).join("")}</ul>
-      <button class="btn btn-primary" data-add ${soldOut ? "disabled" : ""}>${soldOut ? "Out of stock" : esc(pl.btn)}</button>
+      <h3>${esc(L.title)}</h3>
+      <p class="sub">${esc(L.sub)}</p>
+      <div class="price"><span class="now"><small>${isBn() ? "৳" : "Tk"}</small>${num(p.price)}</span>${saving ? `<s>${tk(p.was)}</s><span class="save">${t("plan.save", "Save")} ${tk(p.was - p.price)}</span>` : ""}</div>
+      <div class="per">${p.unit > 1 ? `${tk(+(p.price / p.unit).toFixed(2))} ${t("plan.per_bottle", "per bottle")}` : saving ? `${t("plan.regular", "Regular price")} ${tk(p.was)}` : "&nbsp;"}</div>
+      <ul>${L.bullets.filter(Boolean).map(t => `<li>${tick}${esc(t)}</li>`).join("")}</ul>
+      <button class="btn btn-primary" data-add ${soldOut ? "disabled" : ""}>${soldOut ? t("plan.out", "Out of stock") : esc(L.btn)}</button>
     </article>`;
   }).join("");
 }
@@ -993,7 +1012,7 @@ function renderCart() {
   const count = skus.reduce((n, k) => n + cart[k], 0);
   $("cartCount").textContent = count;
   if (!skus.length) {
-    $("cartItems").innerHTML = `<div class="cart-empty"><svg viewBox="0 0 600 488"><use href="#q" fill="currentColor"/></svg><p>Your cart is empty.</p></div>`;
+    $("cartItems").innerHTML = `<div class="cart-empty"><svg viewBox="0 0 600 488"><use href="#q" fill="currentColor"/></svg><p>${t("cart.empty", "Your cart is empty.")}</p></div>`;
     $("cartFoot").style.display = "none"; return;
   }
   $("cartFoot").style.display = "";
@@ -1001,9 +1020,9 @@ function renderCart() {
     const p = PRODUCTS[k], q = cart[k];
     return `<div class="line">
       <div class="thumb"><img src="assets/bottle-clear-v4.webp" alt=""></div>
-      <div><h4>${esc(p.name)}</h4><div class="lp">${tk(p.price)} ${p.was > p.price ? `<s>${tk(p.was)}</s>` : ""}</div>
+      <div><h4>${esc((isBn() && BN.products[k]) || p.name)}</h4><div class="lp">${tk(p.price)} ${p.was > p.price ? `<s>${tk(p.was)}</s>` : ""}</div>
         <div class="qty"><button aria-label="Decrease" data-dec="${esc(k)}">−</button><span>${q}</span><button aria-label="Increase" data-inc="${esc(k)}">+</button></div></div>
-      <div><div class="lt">${tk(p.price * q)}</div><button class="rm" data-rm="${esc(k)}">Remove</button></div>
+      <div><div class="lt">${tk(p.price * q)}</div><button class="rm" data-rm="${esc(k)}">${t("cart.remove", "Remove")}</button></div>
     </div>`;
   }).join("");
   const { sub, was } = cartTotals();
@@ -1012,13 +1031,14 @@ function renderCart() {
 }
 function stockMsg(sku) {
   const left = Math.max(0, LIVE.available[sizeOf(sku)] - bottlesInCart(sizeOf(sku)));
+  if (isBn()) return left > 0 ? BN.ui["stock.left"].replace("{n}", bnDigits(left)).replace("{size}", t("size." + sizeOf(sku), "")) : BN.ui["stock.out"];
   return left > 0 ? `Only ${left} more ${sizeOf(sku) === 2000 ? "2 L" : "500 mL"} bottle${left === 1 ? "" : "s"} available right now.` : "That size is out of stock right now.";
 }
 function add(sku) {
   if (!canAdd(sku)) return toast(stockMsg(sku));
   cart[sku] = (cart[sku] || 0) + 1; save(); renderCart();
   const c = $("cartCount"); c.classList.add("bump"); setTimeout(() => c.classList.remove("bump"), 250);
-  toast(`Added ${PRODUCTS[sku].name}`);
+  toast(`${t("toast.added", "Added")} ${(isBn() && BN.products[sku]) || PRODUCTS[sku].name}`);
 }
 document.getElementById("plans").addEventListener("click", e => { const b = e.target.closest("[data-add]"); if (b && !b.disabled) add(b.closest(".plan").dataset.sku); });
 $("cartItems").addEventListener("click", e => {
@@ -1031,12 +1051,14 @@ $("cartItems").addEventListener("click", e => {
 });
 
 /* ---------- drawer views: cart → checkout → done ---------- */
+let CURRENT_VIEW = "cart";
 function showView(v) {
   $("cartItems").hidden = v !== "cart";
   $("cartFoot").hidden = v !== "cart";
   $("checkoutForm").hidden = v !== "checkout";
   $("orderDone").hidden = v !== "done";
-  $("drawer").querySelector("header h2").textContent = v === "checkout" ? "Checkout" : v === "done" ? "Thank you" : "Your cart";
+  $("drawer").querySelector("header h2").textContent = v === "checkout" ? t("co.title", "Checkout") : v === "done" ? t("done.heading", "Thank you") : t("cart.title", "Your cart");
+  CURRENT_VIEW = v;
 }
 const openCart = () => { showView("cart"); renderCart(); document.body.classList.add("cart-open"); $("drawer").setAttribute("aria-hidden", false); $("closeCart").focus(); };
 const closeCart = () => { document.body.classList.remove("cart-open"); $("drawer").setAttribute("aria-hidden", true); };
@@ -1052,22 +1074,22 @@ function deliveryFee(sub) {
 }
 function updateSummary() {
   const { sub } = cartTotals(), del = deliveryFee(sub);
-  $("coSub").textContent = tk(sub); $("coDel").textContent = del ? tk(del) : "Free"; $("coTotal").textContent = tk(sub + del);
+  $("coSub").textContent = tk(sub); $("coDel").textContent = del ? tk(del) : t("co.free", "Free"); $("coTotal").textContent = tk(sub + del);
   const m = (LIVE.checkout?.methods || []).find(x => x.id === document.querySelector('input[name="pay"]:checked')?.value);
   $("coEmail").required = Boolean(m && m.needsEmail);
-  $("coEmailOpt").textContent = m && m.needsEmail ? "(needed for the payment receipt)" : "(optional)";
-  $("placeOrder").textContent = m && m.id !== "cod" ? `Pay ${tk(sub + del)}` : "Place order";
+  $("coEmailOpt").textContent = m && m.needsEmail ? t("co.email_needed", "(needed for the payment receipt)") : t("co.optional", "(optional)");
+  $("placeOrder").textContent = m && m.id !== "cod" ? `${t("co.pay", "Pay")} ${tk(sub + del)}` : t("co.place", "Place order");
 }
 $("checkout").addEventListener("click", () => {
   if (!LIVE.ok || !LIVE.checkout || !LIVE.checkout.methods.length) {
-    return toast("Online ordering isn't available right now. Please try again shortly.");
+    return toast(t("co.unavailable", "Online ordering isn't available right now. Please try again shortly."));
   }
   const methods = LIVE.checkout.methods;
-  $("coMethods").innerHTML = methods.map((m, i) => `<label><input type="radio" name="pay" value="${esc(m.id)}" ${i === 0 ? "checked" : ""}> ${esc(m.label)}</label>`).join("");
+  $("coMethods").innerHTML = methods.map((m, i) => `<label><input type="radio" name="pay" value="${esc(m.id)}" ${i === 0 ? "checked" : ""}> ${esc(m.id === "cod" ? t("pay.cod", m.label) : m.label)}</label>`).join("");
   const areas = LIVE.checkout.areas || [];
   $("coCitySelect").hidden = !areas.length; $("coCity").hidden = Boolean(areas.length);
   if (areas.length) {
-    $("coCitySelect").innerHTML = `<option value="">Choose your area</option>` + areas.map(a => `<option>${esc(a)}</option>`).join("");
+    $("coCitySelect").innerHTML = `<option value="">${t("co.choose_area", "Choose your area")}</option>` + areas.map(a => `<option>${esc(a)}</option>`).join("");
   }
   try { const saved = JSON.parse(localStorage.getItem("sw-customer") || "{}"); for (const k of ["name", "phone", "address", "city", "email"]) if (saved[k] && $("checkoutForm").elements[k]) $("checkoutForm").elements[k].value = saved[k]; } catch (e) {}
   $("coErr").textContent = "";
@@ -1081,18 +1103,18 @@ $("checkoutForm").addEventListener("submit", async (e) => {
   const data = { name: f.name.value, phone: f.phone.value, address: f.address.value, city, email: f.email.value, note: f.note.value,
     payment_method: document.querySelector('input[name="pay"]:checked')?.value,
     items: Object.entries(cart).map(([sku, qty]) => ({ sku, qty })) };
-  const missing = !data.name.trim() ? "Enter your name." : !data.phone.trim() ? "Enter your mobile number." : !data.address.trim() ? "Enter your delivery address." : !data.city.trim() ? "Enter your area or city." : $("coEmail").required && !data.email.trim() ? "Enter your email address for the payment receipt." : "";
+  const missing = !data.name.trim() ? t("co.err_name", "Enter your name.") : !data.phone.trim() ? t("co.err_phone", "Enter your mobile number.") : !data.address.trim() ? t("co.err_address", "Enter your delivery address.") : !data.city.trim() ? t("co.err_city", "Enter your area or city.") : $("coEmail").required && !data.email.trim() ? t("co.err_email", "Enter your email address for the payment receipt.") : "";
   if (missing) { $("coErr").textContent = missing; return; }
   const btn = $("placeOrder"); btn.disabled = true; $("coErr").textContent = "";
   try { localStorage.setItem("sw-customer", JSON.stringify({ name: data.name, phone: data.phone, address: data.address, city, email: data.email })); } catch (x) {}
   try {
     const r = await fetch("/api/site?action=order", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
     const out = await r.json().catch(() => ({}));
-    if (!r.ok) throw new Error(out.error || "Your order could not be placed. Please try again.");
+    if (!r.ok) throw new Error(out.error || t("co.err_generic", "Your order could not be placed. Please try again."));
     cart = {}; save(); renderCart(); loadLive();
     if (out.redirectUrl) { location.href = out.redirectUrl; return; }
-    $("doneCode").textContent = `Order ${out.code}`;
-    $("doneMsg").textContent = out.message || "";
+    $("doneCode").textContent = `${t("done.order", "Order")} ${out.code}`;
+    $("doneMsg").textContent = isBn() ? BN.ui["done.cod_msg"] : (out.message || "");
     $("doneLink").href = `/order?code=${encodeURIComponent(out.code)}&token=${encodeURIComponent(out.token)}`;
     showView("done");
   } catch (err) {
@@ -1138,12 +1160,11 @@ function applyContent(c) {
   for (const [key, val] of Object.entries(c)) {
     if (key.startsWith("plans.") || key.startsWith("order.") || key === "marquee.items" || key.startsWith("announce.") || key === "hero.sale_show") continue;
     const el = document.querySelector(`[data-cms="${key}"]`);
-    if (el && typeof val === "string") el.textContent = val;
+    if (el && typeof val === "string") { el.dataset.en = val; el.textContent = (isBn() && BN.cms[key]) || val; }
   }
   if (typeof c["marquee.items"] === "string") {
     const items = c["marquee.items"].split("\n").filter(Boolean);
-    const row = items.map(t => `<span>${esc(t)}</span>`).join("");
-    if (items.length) $("marqueeTrack").innerHTML = row + row;
+    if (items.length) { MARQUEE_EN = items; renderMarquee(); }
   }
   if (c["hero.sale_show"] === false) $("saleChip").hidden = true;
   if (c["announce.enabled"] && c["announce.text"]) { $("announce").textContent = c["announce.text"]; $("announce").hidden = false; document.documentElement.style.scrollPaddingTop = (nav.offsetHeight + 12) + "px"; }
@@ -1172,9 +1193,45 @@ async function loadLive() {
     renderPlans(); renderCart();
   } catch (e) {
     // No server (for example the page opened as a file): keep the built-in content.
-    $("checkoutNote").textContent = "Online ordering opens soon.";
+    $("checkoutNote").dataset.en = "Online ordering opens soon."; $("checkoutNote").dataset.i18n = "co.opens_soon"; $("checkoutNote").textContent = t("co.opens_soon", "Online ordering opens soon.");
   }
 }
+let MARQUEE_EN = (() => { const sp = [...document.querySelectorAll("#marqueeTrack span")]; return sp.slice(0, sp.length / 2).map((x) => x.textContent); })();
+function renderMarquee() {
+  const items = isBn() ? BN.marquee : MARQUEE_EN;
+  const row = items.map((x) => `<span>${esc(x)}</span>`).join("");
+  $("marqueeTrack").innerHTML = row + row;
+}
+function applyLang() {
+  document.documentElement.lang = isBn() ? "bn" : "en";
+  for (const el of document.querySelectorAll("[data-cms]")) {
+    if (el.dataset.en === undefined) el.dataset.en = el.textContent;
+    el.textContent = (isBn() && BN.cms[el.dataset.cms]) || el.dataset.en;
+  }
+  for (const el of document.querySelectorAll("[data-i18n]")) {
+    if (el.dataset.en === undefined) el.dataset.en = el.textContent;
+    el.textContent = t(el.dataset.i18n, el.dataset.en);
+  }
+  for (const el of document.querySelectorAll("[data-i18n-ph]")) {
+    if (el.dataset.enPh === undefined) el.dataset.enPh = el.placeholder;
+    el.placeholder = t(el.dataset.i18nPh, el.dataset.enPh);
+  }
+  renderMarquee();
+  const lb = $("langBtn");
+  lb.textContent = isBn() ? "English" : "বাংলা";
+  lb.lang = isBn() ? "en" : "bn";
+  lb.setAttribute("aria-label", isBn() ? "View this site in English" : "সাইটটি বাংলায় দেখুন");
+  activeIdx = -1; pickCard();
+  renderPlans(); renderCart(); placePill();
+  showView(CURRENT_VIEW);
+  if (!$("checkoutForm").hidden) updateSummary();
+}
+$("langBtn").addEventListener("click", () => {
+  LANG = isBn() ? "en" : "bn";
+  try { localStorage.setItem("sw-lang", LANG); } catch (e) {}
+  applyLang();
+});
+if (BN) applyLang(); else $("langBtn").hidden = true;
 loadLive();
 </script>
 </body>
